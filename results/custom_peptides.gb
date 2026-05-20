@@ -1,0 +1,194 @@
+LOCUS       KY793107                 540 bp    RNA     linear   VRL 20-SEP-2017
+DEFINITION  Atypical porcine pestivirus isolate Farm1 Npro gene, partial cds.
+ACCESSION   KY793107
+VERSION     KY793107.1
+KEYWORDS    .
+SOURCE      atypical porcine pestivirus
+  ORGANISM  atypical porcine pestivirus
+            Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Flasuviricetes;
+            Amarillovirales; Flaviviridae; Orthopestivirus; Orthopestivirus
+            scrofae.
+REFERENCE   1  (bases 1 to 540)
+  AUTHORS   Zhang,H., Wen,W., Hao,G., Hu,Y., Chen,H., Qian,P. and Li,X.
+  TITLE     Phylogenetic and genomic characterization of a novel atypical
+            porcine pestivirus in China
+  JOURNAL   Transbound Emerg Dis (2017) In press
+   PUBMED   28710801
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 540)
+  AUTHORS   Wen,W., Zhang,H., Li,X., Chen,H. and Qian,P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-MAR-2017) Huazhong Agricultural University, State Key
+            Laboratory of Agriculture Microbiology, Shizishan Street, Wuhan,
+            Hubei 430070, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..540
+                     /organism="atypical porcine pestivirus"
+                     /mol_type="genomic RNA"
+                     /isolate="Farm1"
+                     /host="Sus scrofa"
+                     /db_xref="taxon:1914447"
+                     /geo_loc_name="China"
+                     /collection_date="Jun-2016"
+     CDS             1..>540
+                     /note="non-structural protein"
+                     /codon_start=1
+                     /product="Npro"
+                     /protein_id="ASR74747.1"
+                     /translation="MEKQIAYYLKKEKQRNGWTELVVGESGTKITTLSGKTYRGTWEM
+                     EKRTNPYGTYLPRPSPQQLTALHPHPVVNCRVVEYKEVDPNYGDCPNTNGVFIDEKGR
+                     RLSSPPLGIWKIRLDYSDLVNINRPIPASGMNSYRVETCSGELAIVTPLHDRVLVEDY
+                     RRLYQWKPNCEGIVLYVKTC"
+ORIGIN      
+        1 atggaaaaac agattgcata ttacttaaaa aaagaaaaac aaagaaatgg gtggacggaa
+       61 ctggtggtag gagaaagtgg tacaaaaata actacgctat ctggaaagac ctatcgagga
+      121 acttgggaga tggagaaacg aacgaaccct tacggaacct atctccccag acctagtcct
+      181 caacagctca cagccctaca cccccaccca gtggtgaatt gtagggtggt tgagtacaag
+      241 gaggtggacc ctaattatgg tgattgcccg aatacaaatg gggtatttat tgacgaaaag
+      301 ggtagaaggc tgagcagtcc tccattgggt atttggaaga taagactgga ctatagcgac
+      361 ctggtaaata taaatagacc aatccccgct agtgggatga actcttaccg agtcgagacc
+      421 tgcagtgggg agttggctat tgtaacaccg ctacatgata gggtgcttgt agaagactac
+      481 aggagactat accaatggaa acccaactgt gaagggatag tgctctatgt gaaaacttgt
+//
+
+LOCUS       OQ575361                 723 bp    RNA     linear   VRL 03-DEC-2023
+DEFINITION  Atypical porcine pestivirus isolate China/HLJ436/2018 E2 (E2) gene,
+            partial cds.
+ACCESSION   OQ575361
+VERSION     OQ575361.1
+KEYWORDS    .
+SOURCE      atypical porcine pestivirus
+  ORGANISM  atypical porcine pestivirus
+            Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Flasuviricetes;
+            Amarillovirales; Flaviviridae; Orthopestivirus; Orthopestivirus
+            scrofae.
+REFERENCE   1  (bases 1 to 723)
+  AUTHORS   Song,H., Gao,X., Fu,Y., Li,J., Fan,G., Shao,L., Zhang,J., Qiu,H.J.
+            and Luo,Y.
+  TITLE     Isolation and Molecular Characterization of Atypical Porcine
+            Pestivirus Emerging in China
+  JOURNAL   Viruses 15 (11), 2149 (2023)
+   PUBMED   38005827
+  REMARK    Publication Status: Online-Only
+REFERENCE   2  (bases 1 to 723)
+  AUTHORS   Song,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-MAR-2023) State Key Laboratory of Veterinary
+            Biotechnology, Harbin Veterinary Research Institute, Chinese
+            Academy of Agricultural Sciences, 678 Haping Rd., Harbin,
+            Heilongjiang, Harbin, Heilongjiang 150069, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..723
+                     /organism="atypical porcine pestivirus"
+                     /mol_type="genomic RNA"
+                     /isolate="China/HLJ436/2018"
+                     /host="Sus scrofa"
+                     /db_xref="taxon:1914447"
+                     /geo_loc_name="China"
+                     /collection_date="2018"
+                     /note="genotype: 1"
+     gene            <1..>723
+                     /gene="E2"
+     CDS             <1..>723
+                     /gene="E2"
+                     /codon_start=1
+                     /product="E2"
+                     /protein_id="WPM03495.1"
+                     /translation="SCIKRQDYYNVQLVVEEKTGVEKRSIMGKWTVITREGREPRLME
+                     QIKMVSNESVSETYCYNRLNTSSWGRRPTRQRGCGQTVPYWPGDNVLEEQYYSMGYWV
+                     NATGGCQLREGVWLSRKGNVQCQRNGSSLMLQLAIKEDNDTMEIPCDPVETESMGPVA
+                     QGTCVYSWAVAPRGWYYNRKDGYWLQYIKKNDYQYWTKMPTASSATMMYRHLLPLLVA
+                     CLMGGRISVWIVAMLLSLQVEAS"
+ORIGIN      
+        1 tcatgtataa aaaggcaaga ctactacaac gtccagctag tcgttgaaga aaagacaggc
+       61 gtagaaaaaa gatctataat gggcaagtgg actgtgataa ctagggaagg ccgagaacca
+      121 agattaatgg aacagataaa aatggtgtca aatgaaagtg tgtcagaaac ctactgctat
+      181 aataggctca ataccagcag ttgggggcgg cgaccgacaa gacagagagg gtgcggtcaa
+      241 acagtgccct actggcccgg cgataatgtc ctagaagaac aatactatag catgggctac
+      301 tgggtgaacg caacaggtgg ttgccaactt agggaaggcg tatggctatc aagaaagggc
+      361 aatgtgcagt gccagcgtaa tgggtcatcc ttgatgctgc aattggcgat aaaagaagac
+      421 aatgacacca tggaaatacc gtgcgaccca gtggaaacag aaagcatggg cccagtcgcg
+      481 cagggtactt gcgtgtacag ctgggcagtc gccccaagag ggtggtacta taataggaaa
+      541 gatggctact ggctgcagta cataaagaaa aatgattacc agtactggac aaaaatgcct
+      601 actgcttcgt ccgcgacaat gatgtaccgc cacctgctcc ctttgctggt agcctgcctt
+      661 atgggcggca ggatatcagt gtggattgtt gcaatgctcc tatctctaca ggtggaagct
+      721 agt
+//
+
+LOCUS       MK564005                1348 bp    RNA     linear   VRL 21-APR-2019
+DEFINITION  Atypical porcine pestivirus isolate GX04/2018 polyprotein gene,
+            partial cds.
+ACCESSION   MK564005
+VERSION     MK564005.1
+KEYWORDS    .
+SOURCE      atypical porcine pestivirus
+  ORGANISM  atypical porcine pestivirus
+            Viruses; Riboviria; Orthornavirae; Kitrinoviricota; Flasuviricetes;
+            Amarillovirales; Flaviviridae; Orthopestivirus; Orthopestivirus
+            scrofae.
+REFERENCE   1  (bases 1 to 1348)
+  AUTHORS   Pan,S. and Chen,Z.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (18-FEB-2019) College of Veterinary Medicine, Yangzhou
+            University, No. 48 Wenhui East Road, Yangzhou, Jiangsu 225009,
+            China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1348
+                     /organism="atypical porcine pestivirus"
+                     /mol_type="genomic RNA"
+                     /isolate="GX04/2018"
+                     /host="swine"
+                     /db_xref="taxon:1914447"
+                     /geo_loc_name="China"
+                     /collection_date="Mar-2018"
+     CDS             <1..>1348
+                     /codon_start=2
+                     /product="polyprotein"
+                     /protein_id="QCB65262.1"
+                     /translation="YTKLSGITEKLLVGTMVGYIGYKALTRNHVPWVSKEYSYELTDS
+                     PDTYENSFAPLDVDVQSPGENRRPEQLADHQLRQLLEIGKDKTIGFLKGIHEFTSGAI
+                     NSPKALSIWEKIYQYLKKHQGEIVSSAAWGSATALHDSIKSRLGDEVATAVIILKYLA
+                     FGERELSGLTRQVLIDIIVYYIVNKPRFEGDDYAKRKGRRLVIEVLMGALATYAVSNF
+                     WGVSINKVLQPISDYLPYATATLAFLRPTFMESAVVVASSIYRAFLSIKHAENRSLVT
+                     QVASAALEVMGLTPVSAGLGVLLGLGLCVLHMNIDKNEEKRTLILKMFVKNFIDQAAL
+                     DELDKLEPEKIILSLLEGIQTCTNPVRAIMNLYRVYYKGESFTEALSKMAGKSLIVMV
+                     IVEFLELTGQTQGGYIDLSTNLLTHLLEKLKKVANLAIGEARKVLLPIPYLYCETWQ"
+     mat_peptide     14..217
+                     /product="NS4a"
+     mat_peptide     218..1234
+                     /product="NS4b"
+ORIGIN      
+        1 gtatacaaaa ctctctggga tcactgagaa gctactggtg ggtacaatgg tcgggtatat
+       61 aggatacaag gctttaacta gaaatcatgt cccctgggtc agcaaagaat actcttacga
+      121 gttgactgac tccccagaca cttacgagaa ctcattcgca cctctggatg tggacgtcca
+      181 aagccctggg gaaaacaggc gtccagagca gctggcagac catcaactac ggcaattact
+      241 agagattgga aaagataaga caatcggctt cttaaaagga attcatgagt tcactagtgg
+      301 ggctataaat agtcctaaag ctctgagtat atgggagaaa atatatcagt acttgaagaa
+      361 acatcaaggt gaaatcgtct catcagcggc atggggcagt gcaacggctc tccacgacag
+      421 tatcaagtct agactggggg atgaagttgc taccgcagtg ataattctca agtacctagc
+      481 atttggagag agggagttat ctggactcac caggcaggtc ctgattgaca tcatagtata
+      541 ctacatagtt aacaagcccc gttttgaagg agatgattat gcaaagagaa agggaagaag
+      601 gctagtcatc gaggtattaa tgggggcact ggcgacttac gcagtgtcca atttttgggg
+      661 cgtgtccatt aataaggtgt tacaaccaat atctgattac ctgccctatg ctaccgccac
+      721 tctagcattc ctccgtccga cctttatgga atcagcagtg gtggttgcct cttccatcta
+      781 cagagctttc ctttctatca agcatgcaga gaataggagt ctcgtcacac aggttgcctc
+      841 tgctgctctt gaagtcatgg gtttgactcc agtgtcggct ggcctgggcg ttttgctagg
+      901 gcttgggttg tgtgtgctcc acatgaacat agacaagaat gaggagaaga ggactttgat
+      961 actgaaaatg ttcgtcaaga acttcataga ccaggcagca ttagatgaat tggacaaatt
+     1021 agagccagag aaaataattc tctcactgct ggaaggtatc caaacctgca caaacccggt
+     1081 cagagccatt atgaacctgt acagggtgta ttataaggga gaatcattca cagaagcctt
+     1141 gtccaagatg gccgggaagt ctctcattgt gatggtcatc gttgagttcc tagaactaac
+     1201 ggggcagacc cagggagggt acatagacct tagcaccaac cttctaaccc acctattaga
+     1261 aaaattgaaa aaggtggcca atcttgctat tggggaggct agaaaggttt tgctgcctat
+     1321 tccatacttg tactgtgaaa cctggcag
+//
+

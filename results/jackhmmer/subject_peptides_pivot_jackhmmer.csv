@@ -1,0 +1,126 @@
+target_name,n_peptides,target_genus,description,C,E,E1,E2,N-Pro,NS1,NS2,NS2A,NS2B,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,preM
+KC411777.1|AGC52807.1,9,Hepacivirus,"Hepacivirus Hepacivirus glareoli, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+KC551800.1|AGQ22075.1,9,Hepacivirus,"Hepacivirus colobi Guereza hepacivirus, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+AF009606.1|AAB66324.1,10,Hepacivirus,"Hepacivirus hominis hepatitis C virus genotype 1a, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+D00944.1|BAA00792.1,10,Hepacivirus,"Hepacivirus Hepacivirus hominis, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+D10988.1|BAA01761.1,10,Hepacivirus,"Hepacivirus Hepacivirus hominis, polyprotein precursor",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+D17763.1|BAA04609.1,10,Hepacivirus,"Hepacivirus hominis Hepatitis C virus (isolate NZL1), polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+D63821.1|BAA09890.1,10,Hepacivirus,"Hepacivirus hominis Hepatitis C virus (isolate JK049), polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+D63822.1|BAA09891.1,10,Hepacivirus,"Hepacivirus hominis Hepatitis C virus (isolate JK046), polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+D90208.1|BAA14233.1,10,Hepacivirus,"Hepacivirus Hepacivirus hominis, unnamed protein product; ORF",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+EF108306.2|ABN05226.1,10,Hepacivirus,"Hepacivirus hominis Hepatitis C virus QC69, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+GU814265.1|ADF97233.1,10,Hepacivirus,"Hepacivirus hominis Hepatitis C virus ED43, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KC411784.1|AGC52814.1,10,Hepacivirus,"Hepacivirus Hepacivirus myodae, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KC411806.1|AGC52836.1,10,Hepacivirus,"Hepacivirus Hepacivirus rhabdomysis, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KC796074.1|AGK41004.1,10,Hepacivirus,"Hepacivirus Hepacivirus macronycteridis, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KC796077.1|AGK41007.1,10,Hepacivirus,"Hepacivirus Hepacivirus vittatae, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KC796078.1|AGK41008.1,10,Hepacivirus,"Hepacivirus Hepacivirus otomopis, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KC815310.1|AGJ71779.1,10,Hepacivirus,"Hepacivirus Hepacivirus peromysci, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KJ950938.1|AIU36220.1,10,Hepacivirus,"Hepacivirus Hepacivirus ratti, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KJ950939.1|AIU36221.1,10,Hepacivirus,"Hepacivirus Hepacivirus norvegici, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KP325401.1|AJF44501.1,10,Hepacivirus,"Hepacivirus equi Non-primate hepacivirus NZP1, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KP641127.2|AKH10573.1,10,Hepacivirus,"Hepacivirus Hepacivirus bovis, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+KX905133.1|AQV09561.1,10,Hepacivirus,"Hepacivirus ratti Norway rat hepacivirus 1, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+M62321.1|AAA45676.1,10,Hepacivirus,"Hepacivirus hominis hepatitis C virus genotype 1a, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+U22304.1|AAC54059.1,10,Hepacivirus,"Hepacivirus Hepacivirus platyrrhini, polypeptide",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+Y12083.1|CAA72801.1,10,Hepacivirus,"Hepacivirus hominis Hepatitis C virus (isolate EUHK2), polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+Y13184.1|CAA73640.1,10,Hepacivirus,"Hepacivirus hominis Hepatitis C virus (isolate EUH1480), polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,p7,0
+AF144692.1|AAF37322.1,10,Orthoflavivirus,"Orthoflavivirus bravoense Rio Bravo virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+AF160193.1|AAF70829.1,10,Orthoflavivirus,"Orthoflavivirus apoiense Apoi virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+AF253419.1|AAF75259.1,10,Orthoflavivirus,"Orthoflavivirus langatense Langat virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+AF311056.1|AAL32169.1,10,Orthoflavivirus,"Orthoflavivirus powassanense Deer tick virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+AF331718.1|AAL08421.1,10,Orthoflavivirus,"Orthoflavivirus kyasanurense Alkhumra hemorrhagic fever virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+AJ242984.1|CAC82912.1,10,Orthoflavivirus,"Orthoflavivirus modocense Modoc virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+AJ299445.1|CAC82713.1,10,Orthoflavivirus,"Orthoflavivirus montanaense Montana myotis leukoencephalitis virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+AY193805.1|AAP29989.1,10,Orthoflavivirus,"Orthoflavivirus omskense Omsk hemorrhagic fever virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+AY323490.1|AAQ91607.1,10,Orthoflavivirus,"Orthoflavivirus kyasanurense Kyasanur Forest disease virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+DQ235144.1|ABB90668.1,10,Orthoflavivirus,"Orthoflavivirus meabanense Meaban virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+DQ235145.1|ABB90669.1,10,Orthoflavivirus,"Orthoflavivirus gadgetsense Gadgets Gully virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+DQ235146.1|ABB90670.1,10,Orthoflavivirus,"Orthoflavivirus kadamense Kadam virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+DQ235149.1|ABB90673.1,10,Orthoflavivirus,"Orthoflavivirus royalense Royal Farm virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+DQ235150.1|ABB90674.1,10,Orthoflavivirus,"Orthoflavivirus saumarezense Saumarez Reef virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+DQ235151.1|ABB90675.1,10,Orthoflavivirus,"Orthoflavivirus loupingi Turkish sheep encephalitis virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+DQ235152.1|ABB90676.1,10,Orthoflavivirus,"Orthoflavivirus Spanish sheep encephalitis virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+DQ235153.1|ABB90677.1,10,Orthoflavivirus,"Orthoflavivirus Greek goat encephalitis virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+KF815939.1|AHH82586.1,10,Orthoflavivirus,"Orthoflavivirus tyuleniyense Tyuleniy virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+KJ469371.1|AJA91182.1,10,Orthoflavivirus,"Orthoflavivirus jutiapaense Jutiapa virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+L06436.1|AAA02739.1,10,Orthoflavivirus,"Orthoflavivirus powassanense Powassan virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+L40361.3|AAF82240.2,10,Orthoflavivirus,"Orthoflavivirus encephalitidis tick-borne encephalitis virus-Siberian subtype, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+U27495.1|AAA86870.1,10,Orthoflavivirus,"Orthoflavivirus encephalitidis tick-borne encephalitis virus-European subtype, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+Y07863.1|CAA69190.1,10,Orthoflavivirus,"Orthoflavivirus loupingi Louping ill virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,0,preM
+AB114858.1|BAC79364.1,11,Orthoflavivirus,"Orthoflavivirus yokoseense Yokose virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+AF161266.1|AAF05296.1,11,Orthoflavivirus,"Orthoflavivirus murrayense Murray Valley encephalitis virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+AF326573.1|AAK01233.1,11,Orthoflavivirus,"Orthoflavivirus denguei dengue virus type 4, polyprotein precursor",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+AY453411.1|AAS59402.1,11,Orthoflavivirus,"Orthoflavivirus usutuense Usutu virus, polyprotein precursor",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+AY632535.2|AAV34151.1,11,Orthoflavivirus,"Orthoflavivirus zikaense Zika virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+AY632536.4|AAV34152.1,11,Orthoflavivirus,"Orthoflavivirus aroaense Aroa virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+AY632539.4|AAV34155.1,11,Orthoflavivirus,"Orthoflavivirus ilheusense Ilheus virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+AY632540.2|AAV34156.1,11,Orthoflavivirus,"Orthoflavivirus kedougouense Kedougou virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+AY632541.4|AAV34157.1,11,Orthoflavivirus,"Orthoflavivirus kokoberaorum Kokobera virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+AY632545.2|AAV34161.1,11,Orthoflavivirus,"Orthoflavivirus bagazaense Bagaza virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+D00246.1|BAA00176.1,11,Orthoflavivirus,"Orthoflavivirus nilense Kunjin virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+DQ525916.1|ABG37975.1,11,Orthoflavivirus,"Orthoflavivirus louisense St. Louis encephalitis virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+DQ837641.1|ABI23561.1,11,Orthoflavivirus,"Orthoflavivirus entebbeense Entebbe bat virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+DQ837642.1|ABI23562.1,11,Orthoflavivirus,"Orthoflavivirus sepikense Sepik virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+DQ859056.1|ABI54472.1,11,Orthoflavivirus,"Orthoflavivirus banziense Banzi virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+DQ859057.1|ABI54473.1,11,Orthoflavivirus,"Orthoflavivirus boubouiense Bouboui virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+DQ859060.1|ABI54476.1,11,Orthoflavivirus,"Orthoflavivirus edgehillense Edge Hill virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+DQ859062.1|ABI54478.1,11,Orthoflavivirus,"Orthoflavivirus saboyaense Saboya virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+DQ859065.1|ABI54481.1,11,Orthoflavivirus,"Orthoflavivirus ugandaense Uganda S virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+DQ859066.1|ABI54482.1,11,Orthoflavivirus,"Orthoflavivirus jugraense Jugra virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+DQ859067.1|ABI54483.1,11,Orthoflavivirus,"Orthoflavivirus saboyaense Potiskum virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+EU707555.1|ACH70606.1,11,Orthoflavivirus,"Orthoflavivirus wesselsbronense Wesselsbron virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+JF895923.2|AEJ87340.1,11,Orthoflavivirus,"Orthoflavivirus tembusu Tembusu virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+JX236040.3|AFS89612.2,11,Orthoflavivirus,"Orthoflavivirus ntayaense Ntaya virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+KF917536.1|AIU94740.1,11,Orthoflavivirus,"Orthoflavivirus cacipacoreense Cacipacore virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+KJ776791.2|AHZ13508.1,11,Orthoflavivirus,"Orthoflavivirus zikaense Zika virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+KX377337.1|ANK57897.1,11,Orthoflavivirus,"Orthoflavivirus zikaense Zika virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+KY766069.1|ARB08102.1,11,Orthoflavivirus,"Orthoflavivirus zikaense Zika virus, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+M12294.2|AAA48498.2,11,Orthoflavivirus,"Orthoflavivirus nilense West Nile virus, polyprotein precursor",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+M18370.1|AAA81554.1,11,Orthoflavivirus,"Orthoflavivirus japonicum Japanese encephalitis virus, JEV polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+M93130.1|AAA99437.1,11,Orthoflavivirus,"Orthoflavivirus denguei dengue virus type 3, unnamed protein product",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+U87411.1|AAB58782.1,11,Orthoflavivirus,"Orthoflavivirus denguei Dengue virus 2 Thailand/16681/84, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+U88536.1|AAB70695.1,11,Orthoflavivirus,"Orthoflavivirus denguei dengue virus type 1, polyprotein",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+X03700.1|CAA27332.1,11,Orthoflavivirus,"Orthoflavivirus flavi Yellow fever virus, polyprotein precursor",C,E,0,0,0,NS1,0,NS2A,NS2B,NS3,NS4A,NS4B,0,0,RdRp,p7,preM
+KC410872.1|AGI04301.1,8,Pegivirus,"Pegivirus caballi Equine pegivirus 1, polyprotein",0,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+KC796076.1|AGK41006.1,8,Pegivirus,"Pegivirus scotophili bat pegivirus G, polyprotein",0,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+KC796080.1|AGK41010.1,8,Pegivirus,"Pegivirus carolliae bat pegivirus F, polyprotein",0,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+KC815311.1|AGJ71780.1,8,Pegivirus,"Pegivirus Pegivirus neotomae, polyprotein",0,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+KT439329.1|ALE27082.1,8,Pegivirus,"Pegivirus columbiaense Human hepegivirus, polyprotein",0,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+KU351669.1|ANO81671.1,8,Pegivirus,"Pegivirus Pegivirus suis, polyprotein",0,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+U22303.1|AAC55983.1,8,Pegivirus,"Pegivirus Pegivirus platyrrhini, polyprotein",0,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+AB003289.1|BAA22476.1,9,Pegivirus,"Pegivirus hominis GB virus C, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+AB003292.1|BAA22479.1,9,Pegivirus,"Pegivirus hominis GB virus C, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+AB021287.1|BAA36518.1,9,Pegivirus,"Pegivirus hominis GB virus C, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+AF070476.1|AAD31543.1,9,Pegivirus,"Pegivirus hominis simian pegivirus-chimpanzee, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+AY196904.1|AAO42519.1,9,Pegivirus,"Pegivirus hominis GB virus C, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+AY949771.1|AAX68554.1,9,Pegivirus,"Pegivirus hominis human pegivirus genotype 5, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+GU566734.1|ADK12629.1,9,Pegivirus,"Pegivirus pteropi GB virus-D, polyprotein precursor",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+GU566735.1|ADK12630.1,9,Pegivirus,"Pegivirus pteropi GB virus-D, polyprotein precursor",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+KC145265.1|AGH70217.1,9,Pegivirus,"Pegivirus equi Theiler's disease-associated virus, polyprotein precursor",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+KC796088.1|AGK41018.1,9,Pegivirus,"Pegivirus sturnirae bat pegivirus I, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+U44402.1|AAA96964.1,9,Pegivirus,"Pegivirus hominis GB virus C, polyprotein precursor",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+U45966.1|AAA96965.1,9,Pegivirus,"Pegivirus hominis GB virus C, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+U63715.1|AAC55951.1,9,Pegivirus,"Pegivirus hominis GB virus C, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+U94421.1|AAB71133.1,9,Pegivirus,"Pegivirus Pegivirus platyrrhini, polyprotein precursor",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,0,RdRp,0,0
+KY370100.1|ATP66855.1,11,Pestivirus,"Pestivirus Rodent pestivirus, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,0,0
+MK910227.1|QFQ60722.1,11,Pestivirus,"Pestivirus Phocoena pestivirus, polyprotein",C,0,E1,E2,0,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+AF037405.1|AAC16444.1,12,Pestivirus,"Pestivirus ovis Border disease virus X818, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+AF144617.2|AAF02523.2,12,Pestivirus,"Pestivirus giraffae Pestivirus giraffe-1 H138, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+AY781152.3|AAX12371.2,12,Pestivirus,"Pestivirus antilocaprae Pronghorn antelope pestivirus, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+EF100713.2|ABO21120.2,12,Pestivirus,"Pestivirus australiaense Porcine pestivirus isolate Bungowannah, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+FJ040215.1|ACM79934.1,12,Pestivirus,"Pestivirus brazilense Bovine viral diarrhea virus 3 Th/04_KhonKaen, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+FJ527854.1|ACQ83621.1,12,Pestivirus,"Pestivirus tauri Bovine viral diarrhea virus 2, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+JX428945.1|AFS63897.1,12,Pestivirus,"Pestivirus aydinense Aydin-like pestivirus, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+KJ950914.1|AIU36197.1,12,Pestivirus,"Pestivirus Pestivirus ratti, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+KR011347.1|AKS24977.1,12,Pestivirus,"Pestivirus scrofae atypical porcine pestivirus, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+KY370101.1|ATP66856.1,12,Pestivirus,"Pestivirus Rodent pestivirus, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+KY436034.1|ASD34121.1,12,Pestivirus,"Pestivirus Linda virus, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+M31182.1|AAA42854.1,12,Pestivirus,"Pestivirus bovis Bovine viral diarrhea virus 1-NADL, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+M96751.1|AAA42860.1,12,Pestivirus,"Pestivirus bovis Bovine viral diarrhea virus 1-SD1, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+MH282908.1|AYV99177.1,12,Pestivirus,"Pestivirus S Bat pestivirus BtSk-PestV-1/GX2017, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+MK618726.1|QDJ94981.1,12,Pestivirus,"Pestivirus O ovine/IT pestivirus, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+MK636874.1|QIE06436.1,12,Pestivirus,"Pestivirus P Dongyang pangolin virus, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+MZ664274.1|QZA87341.1,12,Pestivirus,"Pestivirus N Tunisian sheep-like pestivirus, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+U18059.1|AAA82981.1,12,Pestivirus,"Pestivirus tauri Bovine viral diarrhea virus 2, polyprotein",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0
+X87939.1|CAA61161.1,12,Pestivirus,"Pestivirus suis Classical swine fever virus - Alfort/187, Hog cholera virus",C,0,E1,E2,N-Pro,0,NS2,0,0,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,0

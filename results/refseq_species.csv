@@ -1,0 +1,96 @@
+genus,virus_name_abbreviation(s),virus_genbank_accession,virus_name(s),virus_refseq_accession,n
+Hepacivirus,BHV-K,KC796074,bat hepacivirus,NC_038430,1
+Hepacivirus,BHV-L,KC796077,bat hepacivirus,NC_031916,1
+Hepacivirus,BHV-M,KC796078,bat hepacivirus,NC_038431,1
+Hepacivirus,BoHV,KP641127,bovine hepacivirus,NC_038432,1
+Hepacivirus,GBV-B,U22304,GB virus-B,NC_038426,1
+Hepacivirus,GHV,KC551800,guereza hepacivirus,NC_074786,1
+Hepacivirus,HCV1a,AF009606,hepatitis C virus genotype 1a,NC_004102,1
+Hepacivirus,HCV3a,D17763,hepatitis C virus genotype 3a,NC_009824,1
+Hepacivirus,HCV5a,Y13184,hepatitis C virus genotype 5a,NC_009826,1
+Hepacivirus,HCV7a,EF108306,hepatitis C virus genotype 7a,NC_030791,1
+Hepacivirus,NPHV,KP325401,non-primate hepacivirus,NC_038425,1
+Hepacivirus,NRHV1,KJ950938,Norway rat hepacivirus 1,NC_025672,1
+Hepacivirus,NRHV2,KJ950939,Norway rat hepacivirus 2,NC_025673,1
+Hepacivirus,RHV-E,KC815310,rodent hepacivirus,NC_021153,1
+Hepacivirus,RHV-F,KC411784,rodent hepacivirus,NC_038427,1
+Hepacivirus,RHV-I,KC411806,rodent hepacivirus,NC_038428,1
+Hepacivirus,RHV-J,KC411777,rodent hepacivirus,NC_038429,1
+Orthoflavivirus,APOIV,AF160193,Apoi virus,NC_003676,1
+Orthoflavivirus,AROAV,AY632536,Aroa virus,NC_009026,1
+Orthoflavivirus,BAGV,AY632545,Bagaza virus,NC_012534,1
+Orthoflavivirus,BANV,DQ859056,Banzi virus,NC_043110,1
+Orthoflavivirus,BOUV,DQ859057,Bouboui virus,NC_033693,1
+Orthoflavivirus,CPCV,KF917536,Cacipacoré virus,NC_026623,1
+Orthoflavivirus,DENV-1,U88536,dengue virus type 1,NC_001477,1
+Orthoflavivirus,DENV-2,U87411,dengue virus type 2,NC_001474,1
+Orthoflavivirus,EHV,DQ859060,Edge Hill virus,NC_030289,1
+Orthoflavivirus,ENTV,DQ837641,Entebbe bat virus,NC_008718,1
+Orthoflavivirus,GGYV,DQ235145,Gadgets Gully virus,NC_033723,1
+Orthoflavivirus,ILHV,AY632539,Ilhéus virus,NC_009028,1
+Orthoflavivirus,JEV,M18370,Japanese encephalitis virus,NC_001437,1
+Orthoflavivirus,JUGV,DQ859066,Jugra virus,NC_033699,1
+Orthoflavivirus,JUTV,KJ469371,Jutiapa virus,NC_026620,1
+Orthoflavivirus,KADV,DQ235146,Kadam virus,NC_033724,1
+Orthoflavivirus,KEDV,AY632540,Kédougou virus,NC_012533,1
+Orthoflavivirus,KFDV,AY323490,Kyasanur Forest disease virus,NC_039218,1
+Orthoflavivirus,KOKV,AY632541,Kokobera virus,NC_009029,1
+Orthoflavivirus,LGTV,AF253419,Langat virus,NC_003690,1
+Orthoflavivirus,LIV,Y07863,louping ill virus,NC_001809,1
+Orthoflavivirus,MEAV,DQ235144,Meaban virus,NC_033721,1
+Orthoflavivirus,MMLV,AJ299445,Montana myotis leukoencephalitis virus,NC_004119,1
+Orthoflavivirus,MODV,AJ242984,Modoc virus,NC_003635,1
+Orthoflavivirus,MVEV,AF161266,Murray Valley encephalitis virus,NC_000943,1
+Orthoflavivirus,NTAV,JX236040,Ntaya virus,NC_018705,1
+Orthoflavivirus,OHFV,AY193805,Omsk hemorrhagic fever virus,NC_005062,1
+Orthoflavivirus,POTV,DQ859067,Potiskum virus,NC_029054,1
+Orthoflavivirus,POWV,L06436,Powassan virus,NC_003687,1
+Orthoflavivirus,RBV,AF144692,Rio Bravo virus,NC_003675,1
+Orthoflavivirus,RFV,DQ235149,Royal Farm virus,NC_039219,1
+Orthoflavivirus,SABV,DQ859062,Saboya virus,NC_033697,1
+Orthoflavivirus,SEPV,DQ837642,Sepik virus,NC_008719,1
+Orthoflavivirus,SLEV,DQ525916,St. Louis encephalitis virus,NC_007580,1
+Orthoflavivirus,SREV,DQ235150,Saumarez Reef virus,NC_033726,1
+Orthoflavivirus,TBEV-Eur,U27495,tick-borne encephalitis virus-European subtype,NC_001672,1
+Orthoflavivirus,TMUV,JF895923,Tembusu virus,NC_015843,1
+Orthoflavivirus,TYUV,KF815939,Tyuleniy virus,NC_023424,1
+Orthoflavivirus,UGSV,DQ859065,Uganda S virus,NC_033698,1
+Orthoflavivirus,USUV,AY453411,Usutu virus,NC_006551,1
+Orthoflavivirus,WESSV,EU707555,Wesselsbron virus,NC_012735,1
+Orthoflavivirus,WNV,M12294,West Nile virus,NC_001563,1
+Orthoflavivirus,YFV,X03700,yellow fever virus,NC_002031,1
+Orthoflavivirus,YOKV,AB114858,Yokose virus,NC_005039,1
+Orthoflavivirus,ZIKV,AY632535,Zika virus,NC_012532,1
+Pegivirus,BPgV-F,KC796080,bat pegivirus F,NC_038434,1
+Pegivirus,BPgV-G,KC796076,bat pegivirus G,NC_038435,1
+Pegivirus,BPgV-I,KC796088,bat pegivirus I,NC_038437,1
+Pegivirus,EPgV,KC410872,equine pegivirus,NC_020902,1
+Pegivirus,GBV-A; SPgV,U22303,GB virus-A; simian pegivirus,NC_074787,1
+Pegivirus,GBV-A; SPgV,U94421,GB virus-A; simian pegivirus,NC_001837,1
+Pegivirus,GBV-D,GU566734,GB virus-D,NC_030291,1
+Pegivirus,HHPgV,KT439329,human hepegivirus; human pegivirus 2,NC_038436,1
+Pegivirus,HPgV,U44402,human pegivirus genotype 2,NC_001710,1
+Pegivirus,PPgV,KU351669,porcine pegivirus,NC_034442,1
+Pegivirus,RPbV,KC815311,rodent pegivirus,NC_021154,1
+Pegivirus,TDAV,KC145265,Theiler’s disease associated virus,NC_038433,1
+Pestivirus,APPeV,KR011347,atypical porcine pestivirus,NC_038964,1
+Pestivirus,AydinPeV,JX428945,Aydin-like pestivirus,NC_018713,1
+Pestivirus,BDV,AF037405,Border disease virus,NC_003679,1
+Pestivirus,BVDV1,M31182,bovine viral diarrhea virus 1,NC_001461,1
+Pestivirus,BVDV1,M96751,bovine viral diarrhea virus 1,NC_076029,1
+Pestivirus,BVDV2,FJ527854,bovine viral diarrhea virus 2,NC_076032,1
+Pestivirus,BVDV2,U18059,bovine viral diarrhea virus 2,NC_039237,1
+Pestivirus,BtSk-PeV,MH282908,bat pestivirus,NC_077015,1
+Pestivirus,CSFV,X87939,classical swine fever virus,NC_038912,1
+Pestivirus,DYPV,MK636874,pangolin pestivirus,NC_077024,1
+Pestivirus,GPeV,AF144617,giraffe pestivirus,NC_003678,1
+Pestivirus,HoBiPeV,FJ040215,HoBi-like pestivirus,NC_012812,1
+Pestivirus,LindaV,KY436034,Linda virus,NC_035432,1
+Pestivirus,PAPeV,AY781152,pronghorn antelope pestivirus,NC_024018,1
+Pestivirus,PPeV,EF100713,porcine pestivirus,NC_023176,1
+Pestivirus,PhoPeV,MK910227,Phocoena pestivirus,NC_077026,1
+Pestivirus,RPeV,KJ950914,rat pestivirus,NC_025677,1
+Pestivirus,RtAp-PeV,KY370100,rodent pestivirus,NC_077000,1
+Pestivirus,RtNn-PeV,KY370101,rodent pestivirus,NC_077001,1
+Pestivirus,TSV,MZ664274,Tunisian sheep-like pestivirus,NC_077146,1
+Pestivirus,ovIT PeV,MK618726,ovine/IT pestivirus,NC_077023,1

@@ -1,0 +1,467 @@
+,refseq_id,genus,virus_name(s),peptide_name,length
+0,NC_038432.1,Orthohepacivirus,bovine hepacivirus,C,155
+1,NC_038432.1,Orthohepacivirus,bovine hepacivirus,E1,190
+2,NC_038432.1,Orthohepacivirus,bovine hepacivirus,E2,267
+3,NC_038432.1,Orthohepacivirus,bovine hepacivirus,p7,60
+4,NC_038432.1,Orthohepacivirus,bovine hepacivirus,NS2,204
+5,NC_038432.1,Orthohepacivirus,bovine hepacivirus,NS3,624
+6,NC_038432.1,Orthohepacivirus,bovine hepacivirus,NS4A,54
+7,NC_038432.1,Orthohepacivirus,bovine hepacivirus,NS4B,250
+8,NC_038432.1,Orthohepacivirus,bovine hepacivirus,NS5A,396
+9,NC_038432.1,Orthohepacivirus,bovine hepacivirus,RdRp,579
+10,NC_038425.1,Orthohepacivirus,non-primate hepacivirus,C,204
+11,NC_038425.1,Orthohepacivirus,non-primate hepacivirus,E1,188
+12,NC_038425.1,Orthohepacivirus,non-primate hepacivirus,E2,334
+13,NC_038425.1,Orthohepacivirus,non-primate hepacivirus,p7,63
+14,NC_038425.1,Orthohepacivirus,non-primate hepacivirus,NS2,217
+15,NC_038425.1,Orthohepacivirus,non-primate hepacivirus,NS3,631
+16,NC_038425.1,Orthohepacivirus,non-primate hepacivirus,NS4A,54
+17,NC_038425.1,Orthohepacivirus,non-primate hepacivirus,NS4B,257
+18,NC_038425.1,Orthohepacivirus,non-primate hepacivirus,NS5A,406
+19,NC_038425.1,Orthohepacivirus,non-primate hepacivirus,RdRp,588
+20,NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,C,191
+21,NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,E1,192
+22,NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,E2,363
+23,NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,p7,63
+24,NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,NS2,217
+25,NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,NS3,631
+26,NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,NS4A,54
+27,NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,NS4B,261
+28,NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,NS5A,448
+29,NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,RdRp,591
+30,NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,C,191
+31,NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,E1,192
+32,NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,E2,369
+33,NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,p7,63
+34,NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,NS2,217
+35,NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,NS3,631
+36,NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,NS4A,54
+37,NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,NS4B,261
+38,NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,NS5A,452
+39,NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,RdRp,591
+40,NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,C,191
+41,NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,E1,192
+42,NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,E2,364
+43,NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,p7,63
+44,NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,NS2,217
+45,NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,NS3,631
+46,NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,NS4A,54
+47,NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,NS4B,261
+48,NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,NS5A,450
+49,NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,RdRp,591
+50,NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,C,191
+51,NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,E1,192
+52,NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,E2,367
+53,NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,p7,63
+54,NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,NS2,217
+55,NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,NS3,631
+56,NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,NS4A,54
+57,NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,NS4B,261
+58,NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,NS5A,446
+59,NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,RdRp,591
+60,NC_038430.1,Orthohepacivirus,bat hepacivirus,C,190
+61,NC_038430.1,Orthohepacivirus,bat hepacivirus,E1,193
+62,NC_038430.1,Orthohepacivirus,bat hepacivirus,E2,325
+63,NC_038430.1,Orthohepacivirus,bat hepacivirus,p7,63
+64,NC_038430.1,Orthohepacivirus,bat hepacivirus,NS2,217
+65,NC_038430.1,Orthohepacivirus,bat hepacivirus,NS3,628
+66,NC_038430.1,Orthohepacivirus,bat hepacivirus,NS4A,56
+67,NC_038430.1,Orthohepacivirus,bat hepacivirus,NS4B,257
+68,NC_038430.1,Orthohepacivirus,bat hepacivirus,NS5A,504
+69,NC_038430.1,Orthohepacivirus,bat hepacivirus,RdRp,591
+70,NC_038427.1,Orthohepacivirus,rodent hepacivirus,C,147
+71,NC_038427.1,Orthohepacivirus,rodent hepacivirus,E1,173
+72,NC_038427.1,Orthohepacivirus,rodent hepacivirus,E2,293
+73,NC_038427.1,Orthohepacivirus,rodent hepacivirus,p7,55
+74,NC_038427.1,Orthohepacivirus,rodent hepacivirus,NS2,198
+75,NC_038427.1,Orthohepacivirus,rodent hepacivirus,NS3,621
+76,NC_038427.1,Orthohepacivirus,rodent hepacivirus,NS4A,58
+77,NC_038427.1,Orthohepacivirus,rodent hepacivirus,NS4B,246
+78,NC_038427.1,Orthohepacivirus,rodent hepacivirus,NS5A,479
+79,NC_038427.1,Orthohepacivirus,rodent hepacivirus,RdRp,585
+80,NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,C,165
+81,NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,E1,216
+82,NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,E2,272
+83,NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,p7,56
+84,NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,NS2,197
+85,NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,NS3,620
+86,NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,NS4A,61
+87,NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,NS4B,239
+88,NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,NS5A,449
+89,NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,RdRp,580
+90,NC_038431.1,Orthohepacivirus,bat hepacivirus,C,189
+91,NC_038431.1,Orthohepacivirus,bat hepacivirus,E1,193
+92,NC_038431.1,Orthohepacivirus,bat hepacivirus,E2,321
+93,NC_038431.1,Orthohepacivirus,bat hepacivirus,p7,63
+94,NC_038431.1,Orthohepacivirus,bat hepacivirus,NS2,217
+95,NC_038431.1,Orthohepacivirus,bat hepacivirus,NS3,628
+96,NC_038431.1,Orthohepacivirus,bat hepacivirus,NS4A,55
+97,NC_038431.1,Orthohepacivirus,bat hepacivirus,NS4B,259
+98,NC_038431.1,Orthohepacivirus,bat hepacivirus,NS5A,456
+99,NC_038431.1,Orthohepacivirus,bat hepacivirus,RdRp,590
+100,NC_021153.1,Orthohepacivirus,rodent hepacivirus,C,168
+101,NC_021153.1,Orthohepacivirus,rodent hepacivirus,E1,185
+102,NC_021153.1,Orthohepacivirus,rodent hepacivirus,E2,280
+103,NC_021153.1,Orthohepacivirus,rodent hepacivirus,p7,54
+104,NC_021153.1,Orthohepacivirus,rodent hepacivirus,NS2,198
+105,NC_021153.1,Orthohepacivirus,rodent hepacivirus,NS3,621
+106,NC_021153.1,Orthohepacivirus,rodent hepacivirus,NS4A,58
+107,NC_021153.1,Orthohepacivirus,rodent hepacivirus,NS4B,246
+108,NC_021153.1,Orthohepacivirus,rodent hepacivirus,NS5A,355
+109,NC_021153.1,Orthohepacivirus,rodent hepacivirus,RdRp,583
+110,NC_038426.1,Orthohepacivirus,GB virus-B,C,156
+111,NC_038426.1,Orthohepacivirus,GB virus-B,E1,192
+112,NC_038426.1,Orthohepacivirus,GB virus-B,E2,265
+113,NC_038426.1,Orthohepacivirus,GB virus-B,p7,119
+114,NC_038426.1,Orthohepacivirus,GB virus-B,NS2,208
+115,NC_038426.1,Orthohepacivirus,GB virus-B,NS3,627
+116,NC_038426.1,Orthohepacivirus,GB virus-B,NS4A,48
+117,NC_038426.1,Orthohepacivirus,GB virus-B,NS4B,248
+118,NC_038426.1,Orthohepacivirus,GB virus-B,NS5A,411
+119,NC_038426.1,Orthohepacivirus,GB virus-B,RdRp,590
+120,NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,C,208
+121,NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,E1,243
+122,NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,E2,271
+123,NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,p7,55
+124,NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,NS2,198
+125,NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,NS3,621
+126,NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,NS4A,57
+127,NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,NS4B,249
+128,NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,NS5A,506
+129,NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,RdRp,583
+130,NC_038428.1,Orthohepacivirus,rodent hepacivirus,C,172
+131,NC_038428.1,Orthohepacivirus,rodent hepacivirus,E1,197
+132,NC_038428.1,Orthohepacivirus,rodent hepacivirus,E2,255
+133,NC_038428.1,Orthohepacivirus,rodent hepacivirus,p7,53
+134,NC_038428.1,Orthohepacivirus,rodent hepacivirus,NS2,204
+135,NC_038428.1,Orthohepacivirus,rodent hepacivirus,NS3,622
+136,NC_038428.1,Orthohepacivirus,rodent hepacivirus,NS4A,56
+137,NC_038428.1,Orthohepacivirus,rodent hepacivirus,NS4B,251
+138,NC_038428.1,Orthohepacivirus,rodent hepacivirus,NS5A,385
+139,NC_038428.1,Orthohepacivirus,rodent hepacivirus,RdRp,586
+140,NC_031916.1,Orthohepacivirus,bat hepacivirus,C,161
+141,NC_031916.1,Orthohepacivirus,bat hepacivirus,E1,203
+142,NC_031916.1,Orthohepacivirus,bat hepacivirus,E2,265
+143,NC_031916.1,Orthohepacivirus,bat hepacivirus,p7,59
+144,NC_031916.1,Orthohepacivirus,bat hepacivirus,NS2,212
+145,NC_031916.1,Orthohepacivirus,bat hepacivirus,NS3,629
+146,NC_031916.1,Orthohepacivirus,bat hepacivirus,NS4A,57
+147,NC_031916.1,Orthohepacivirus,bat hepacivirus,NS4B,259
+148,NC_031916.1,Orthohepacivirus,bat hepacivirus,NS5A,459
+149,NC_031916.1,Orthohepacivirus,bat hepacivirus,RdRp,597
+150,NC_003676.1,Orthoflavivirus,Apoi virus,C,93
+151,NC_003676.1,Orthoflavivirus,Apoi virus,preM,161
+152,NC_003676.1,Orthoflavivirus,Apoi virus,E,485
+153,NC_003676.1,Orthoflavivirus,Apoi virus,NS1,353
+154,NC_003676.1,Orthoflavivirus,Apoi virus,NS2A,225
+155,NC_003676.1,Orthoflavivirus,Apoi virus,NS2B,130
+156,NC_003676.1,Orthoflavivirus,Apoi virus,NS3,616
+157,NC_003676.1,Orthoflavivirus,Apoi virus,NS4A,119
+158,NC_003676.1,Orthoflavivirus,Apoi virus,NS4B,252
+159,NC_003676.1,Orthoflavivirus,Apoi virus,RdRp,897
+160,NC_009026.2,Orthoflavivirus,Aroa virus,C,107
+161,NC_009026.2,Orthoflavivirus,Aroa virus,preM,167
+162,NC_009026.2,Orthoflavivirus,Aroa virus,E,501
+163,NC_009026.2,Orthoflavivirus,Aroa virus,NS1,352
+164,NC_009026.2,Orthoflavivirus,Aroa virus,NS2A,227
+165,NC_009026.2,Orthoflavivirus,Aroa virus,NS2B,131
+166,NC_009026.2,Orthoflavivirus,Aroa virus,NS3,618
+167,NC_009026.2,Orthoflavivirus,Aroa virus,NS4A,127
+168,NC_009026.2,Orthoflavivirus,Aroa virus,NS4B,253
+169,NC_009026.2,Orthoflavivirus,Aroa virus,RdRp,905
+170,NC_003675.1,Orthoflavivirus,Rio Bravo virus,C,88
+171,NC_003675.1,Orthoflavivirus,Rio Bravo virus,preM,165
+172,NC_003675.1,Orthoflavivirus,Rio Bravo virus,E,484
+173,NC_003675.1,Orthoflavivirus,Rio Bravo virus,NS1,353
+174,NC_003675.1,Orthoflavivirus,Rio Bravo virus,NS2A,229
+175,NC_003675.1,Orthoflavivirus,Rio Bravo virus,NS2B,130
+176,NC_003675.1,Orthoflavivirus,Rio Bravo virus,NS3,617
+177,NC_003675.1,Orthoflavivirus,Rio Bravo virus,NS4A,121
+178,NC_003675.1,Orthoflavivirus,Rio Bravo virus,NS4B,258
+179,NC_003675.1,Orthoflavivirus,Rio Bravo virus,RdRp,897
+180,NC_026623.1,Orthoflavivirus,Cacipacoré virus,C,104
+181,NC_026623.1,Orthoflavivirus,Cacipacoré virus,preM,167
+182,NC_026623.1,Orthoflavivirus,Cacipacoré virus,E,501
+183,NC_026623.1,Orthoflavivirus,Cacipacoré virus,NS1,352
+184,NC_026623.1,Orthoflavivirus,Cacipacoré virus,NS2A,227
+185,NC_026623.1,Orthoflavivirus,Cacipacoré virus,NS2B,132
+186,NC_026623.1,Orthoflavivirus,Cacipacoré virus,NS3,618
+187,NC_026623.1,Orthoflavivirus,Cacipacoré virus,NS4A,126
+188,NC_026623.1,Orthoflavivirus,Cacipacoré virus,NS4B,255
+189,NC_026623.1,Orthoflavivirus,Cacipacoré virus,RdRp,905
+190,NC_001474.2,Orthoflavivirus,dengue virus type 2,C,100
+191,NC_001474.2,Orthoflavivirus,dengue virus type 2,preM,166
+192,NC_001474.2,Orthoflavivirus,dengue virus type 2,E,495
+193,NC_001474.2,Orthoflavivirus,dengue virus type 2,NS1,352
+194,NC_001474.2,Orthoflavivirus,dengue virus type 2,NS2A,218
+195,NC_001474.2,Orthoflavivirus,dengue virus type 2,NS2B,130
+196,NC_001474.2,Orthoflavivirus,dengue virus type 2,NS3,618
+197,NC_001474.2,Orthoflavivirus,dengue virus type 2,NS4A,127
+198,NC_001474.2,Orthoflavivirus,dengue virus type 2,NS4B,248
+199,NC_001474.2,Orthoflavivirus,dengue virus type 2,RdRp,900
+200,NC_001477.1,Orthoflavivirus,dengue virus type 1,C,100
+201,NC_001477.1,Orthoflavivirus,dengue virus type 1,preM,166
+202,NC_001477.1,Orthoflavivirus,dengue virus type 1,E,495
+203,NC_001477.1,Orthoflavivirus,dengue virus type 1,NS1,352
+204,NC_001477.1,Orthoflavivirus,dengue virus type 1,NS2A,218
+205,NC_001477.1,Orthoflavivirus,dengue virus type 1,NS2B,130
+206,NC_001477.1,Orthoflavivirus,dengue virus type 1,NS3,619
+207,NC_001477.1,Orthoflavivirus,dengue virus type 1,NS4A,127
+208,NC_001477.1,Orthoflavivirus,dengue virus type 1,NS4B,249
+209,NC_001477.1,Orthoflavivirus,dengue virus type 1,RdRp,899
+210,NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,C,96
+211,NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,preM,168
+212,NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,E,496
+213,NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,NS1,352
+214,NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,NS2A,230
+215,NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,NS2B,131
+216,NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,NS3,621
+217,NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,NS4A,126
+218,NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,NS4B,252
+219,NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,RdRp,903
+220,NC_002031.1,Orthoflavivirus,yellow fever virus,C,101
+221,NC_002031.1,Orthoflavivirus,yellow fever virus,preM,164
+222,NC_002031.1,Orthoflavivirus,yellow fever virus,E,493
+223,NC_002031.1,Orthoflavivirus,yellow fever virus,NS1,352
+224,NC_002031.1,Orthoflavivirus,yellow fever virus,NS2A,224
+225,NC_002031.1,Orthoflavivirus,yellow fever virus,NS2B,130
+226,NC_002031.1,Orthoflavivirus,yellow fever virus,NS3,623
+227,NC_002031.1,Orthoflavivirus,yellow fever virus,NS4A,126
+228,NC_002031.1,Orthoflavivirus,yellow fever virus,NS4B,250
+229,NC_002031.1,Orthoflavivirus,yellow fever virus,RdRp,905
+230,NC_009028.2,Orthoflavivirus,Ilhéus virus,C,101
+231,NC_009028.2,Orthoflavivirus,Ilhéus virus,preM,167
+232,NC_009028.2,Orthoflavivirus,Ilhéus virus,E,501
+233,NC_009028.2,Orthoflavivirus,Ilhéus virus,NS1,353
+234,NC_009028.2,Orthoflavivirus,Ilhéus virus,NS2A,227
+235,NC_009028.2,Orthoflavivirus,Ilhéus virus,NS2B,131
+236,NC_009028.2,Orthoflavivirus,Ilhéus virus,NS3,618
+237,NC_009028.2,Orthoflavivirus,Ilhéus virus,NS4A,126
+238,NC_009028.2,Orthoflavivirus,Ilhéus virus,NS4B,255
+239,NC_009028.2,Orthoflavivirus,Ilhéus virus,RdRp,905
+240,NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,C,105
+241,NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,preM,167
+242,NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,E,500
+243,NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,NS1,352
+244,NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,NS2A,227
+245,NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,NS2B,131
+246,NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,NS3,619
+247,NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,NS4A,126
+248,NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,NS4B,255
+249,NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,RdRp,905
+250,NC_009029.2,Orthoflavivirus,Kokobera virus,C,103
+251,NC_009029.2,Orthoflavivirus,Kokobera virus,preM,167
+252,NC_009029.2,Orthoflavivirus,Kokobera virus,E,501
+253,NC_009029.2,Orthoflavivirus,Kokobera virus,NS1,351
+254,NC_009029.2,Orthoflavivirus,Kokobera virus,NS2A,224
+255,NC_009029.2,Orthoflavivirus,Kokobera virus,NS2B,130
+256,NC_009029.2,Orthoflavivirus,Kokobera virus,NS3,616
+257,NC_009029.2,Orthoflavivirus,Kokobera virus,NS4A,126
+258,NC_009029.2,Orthoflavivirus,Kokobera virus,NS4B,250
+259,NC_009029.2,Orthoflavivirus,Kokobera virus,RdRp,903
+260,NC_003690.1,Orthoflavivirus,Langat virus,C,96
+261,NC_003690.1,Orthoflavivirus,Langat virus,preM,164
+262,NC_003690.1,Orthoflavivirus,Langat virus,E,499
+263,NC_003690.1,Orthoflavivirus,Langat virus,NS1,349
+264,NC_003690.1,Orthoflavivirus,Langat virus,NS2A,230
+265,NC_003690.1,Orthoflavivirus,Langat virus,NS2B,131
+266,NC_003690.1,Orthoflavivirus,Langat virus,NS3,621
+267,NC_003690.1,Orthoflavivirus,Langat virus,NS4A,126
+268,NC_003690.1,Orthoflavivirus,Langat virus,NS4B,252
+269,NC_003690.1,Orthoflavivirus,Langat virus,RdRp,903
+270,NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,C,104
+271,NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,preM,167
+272,NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,E,501
+273,NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,NS1,352
+274,NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,NS2A,227
+275,NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,NS2B,131
+276,NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,NS3,618
+277,NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,NS4A,126
+278,NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,NS4B,258
+279,NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,RdRp,906
+280,NC_001809.1,Orthoflavivirus,louping ill virus,C,96
+281,NC_001809.1,Orthoflavivirus,louping ill virus,preM,169
+282,NC_001809.1,Orthoflavivirus,louping ill virus,E,496
+283,NC_001809.1,Orthoflavivirus,louping ill virus,NS1,352
+284,NC_001809.1,Orthoflavivirus,louping ill virus,NS2A,230
+285,NC_001809.1,Orthoflavivirus,louping ill virus,NS2B,131
+286,NC_001809.1,Orthoflavivirus,louping ill virus,NS3,621
+287,NC_001809.1,Orthoflavivirus,louping ill virus,NS4A,126
+288,NC_001809.1,Orthoflavivirus,louping ill virus,NS4B,252
+289,NC_001809.1,Orthoflavivirus,louping ill virus,RdRp,903
+290,NC_003635.1,Orthoflavivirus,Modoc virus,C,91
+291,NC_003635.1,Orthoflavivirus,Modoc virus,preM,87
+292,NC_003635.1,Orthoflavivirus,Modoc virus,E,482
+293,NC_003635.1,Orthoflavivirus,Modoc virus,NS1,353
+294,NC_003635.1,Orthoflavivirus,Modoc virus,NS2A,221
+295,NC_003635.1,Orthoflavivirus,Modoc virus,NS2B,132
+296,NC_003635.1,Orthoflavivirus,Modoc virus,NS3,618
+297,NC_003635.1,Orthoflavivirus,Modoc virus,NS4A,121
+298,NC_003635.1,Orthoflavivirus,Modoc virus,NS4B,254
+299,NC_003635.1,Orthoflavivirus,Modoc virus,RdRp,898
+300,NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,C,90
+301,NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,preM,166
+302,NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,E,484
+303,NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,NS1,354
+304,NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,NS2A,226
+305,NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,NS2B,130
+306,NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,NS3,616
+307,NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,NS4A,121
+308,NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,NS4B,254
+309,NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,RdRp,897
+310,NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,C,105
+311,NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,preM,167
+312,NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,E,501
+313,NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,NS1,352
+314,NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,NS2A,227
+315,NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,NS2B,131
+316,NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,NS3,619
+317,NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,NS4A,126
+318,NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,NS4B,258
+319,NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,RdRp,905
+320,NC_001563.2,Orthoflavivirus,West Nile virus,C,105
+321,NC_001563.2,Orthoflavivirus,West Nile virus,preM,167
+322,NC_001563.2,Orthoflavivirus,West Nile virus,E,497
+323,NC_001563.2,Orthoflavivirus,West Nile virus,NS1,352
+324,NC_001563.2,Orthoflavivirus,West Nile virus,NS2A,231
+325,NC_001563.2,Orthoflavivirus,West Nile virus,NS2B,131
+326,NC_001563.2,Orthoflavivirus,West Nile virus,NS3,619
+327,NC_001563.2,Orthoflavivirus,West Nile virus,NS4A,126
+328,NC_001563.2,Orthoflavivirus,West Nile virus,NS4B,256
+329,NC_001563.2,Orthoflavivirus,West Nile virus,RdRp,905
+330,NC_018705.3,Orthoflavivirus,Ntaya virus,C,105
+331,NC_018705.3,Orthoflavivirus,Ntaya virus,preM,167
+332,NC_018705.3,Orthoflavivirus,Ntaya virus,E,501
+333,NC_018705.3,Orthoflavivirus,Ntaya virus,NS1,352
+334,NC_018705.3,Orthoflavivirus,Ntaya virus,NS2A,227
+335,NC_018705.3,Orthoflavivirus,Ntaya virus,NS2B,131
+336,NC_018705.3,Orthoflavivirus,Ntaya virus,NS3,619
+337,NC_018705.3,Orthoflavivirus,Ntaya virus,NS4A,126
+338,NC_018705.3,Orthoflavivirus,Ntaya virus,NS4B,254
+339,NC_018705.3,Orthoflavivirus,Ntaya virus,RdRp,905
+340,NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,C,96
+341,NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,preM,168
+342,NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,E,496
+343,NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,NS1,352
+344,NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,NS2A,230
+345,NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,NS2B,131
+346,NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,NS3,621
+347,NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,NS4A,126
+348,NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,NS4B,252
+349,NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,RdRp,903
+350,NC_003687.1,Orthoflavivirus,Powassan virus,C,94
+351,NC_003687.1,Orthoflavivirus,Powassan virus,preM,168
+352,NC_003687.1,Orthoflavivirus,Powassan virus,E,497
+353,NC_003687.1,Orthoflavivirus,Powassan virus,NS1,353
+354,NC_003687.1,Orthoflavivirus,Powassan virus,NS2A,230
+355,NC_003687.1,Orthoflavivirus,Powassan virus,NS2B,131
+356,NC_003687.1,Orthoflavivirus,Powassan virus,NS3,622
+357,NC_003687.1,Orthoflavivirus,Powassan virus,NS4A,126
+358,NC_003687.1,Orthoflavivirus,Powassan virus,NS4B,252
+359,NC_003687.1,Orthoflavivirus,Powassan virus,RdRp,903
+360,NC_015843.2,Orthoflavivirus,Tembusu virus,C,105
+361,NC_015843.2,Orthoflavivirus,Tembusu virus,preM,167
+362,NC_015843.2,Orthoflavivirus,Tembusu virus,E,501
+363,NC_015843.2,Orthoflavivirus,Tembusu virus,NS1,352
+364,NC_015843.2,Orthoflavivirus,Tembusu virus,NS2A,227
+365,NC_015843.2,Orthoflavivirus,Tembusu virus,NS2B,131
+366,NC_015843.2,Orthoflavivirus,Tembusu virus,NS3,619
+367,NC_015843.2,Orthoflavivirus,Tembusu virus,NS4A,126
+368,NC_015843.2,Orthoflavivirus,Tembusu virus,NS4B,254
+369,NC_015843.2,Orthoflavivirus,Tembusu virus,RdRp,905
+370,NC_006551.1,Orthoflavivirus,Usutu virus,C,104
+371,NC_006551.1,Orthoflavivirus,Usutu virus,preM,167
+372,NC_006551.1,Orthoflavivirus,Usutu virus,E,500
+373,NC_006551.1,Orthoflavivirus,Usutu virus,NS1,352
+374,NC_006551.1,Orthoflavivirus,Usutu virus,NS2A,227
+375,NC_006551.1,Orthoflavivirus,Usutu virus,NS2B,131
+376,NC_006551.1,Orthoflavivirus,Usutu virus,NS3,619
+377,NC_006551.1,Orthoflavivirus,Usutu virus,NS4A,126
+378,NC_006551.1,Orthoflavivirus,Usutu virus,NS4B,258
+379,NC_006551.1,Orthoflavivirus,Usutu virus,RdRp,905
+380,NC_012532.1,Orthoflavivirus,Zika virus,C,104
+381,NC_012532.1,Orthoflavivirus,Zika virus,preM,168
+382,NC_012532.1,Orthoflavivirus,Zika virus,E,500
+383,NC_012532.1,Orthoflavivirus,Zika virus,NS1,352
+384,NC_012532.1,Orthoflavivirus,Zika virus,NS2A,226
+385,NC_012532.1,Orthoflavivirus,Zika virus,NS2B,130
+386,NC_012532.1,Orthoflavivirus,Zika virus,NS3,617
+387,NC_012532.1,Orthoflavivirus,Zika virus,NS4A,127
+388,NC_012532.1,Orthoflavivirus,Zika virus,NS4B,251
+389,NC_012532.1,Orthoflavivirus,Zika virus,RdRp,903
+390,NC_020902.1,Pegivirus,equine pegivirus,E1,192
+391,NC_020902.1,Pegivirus,equine pegivirus,E2,293
+392,NC_020902.1,Pegivirus,equine pegivirus,NS2,242
+393,NC_020902.1,Pegivirus,equine pegivirus,NS3,609
+394,NC_020902.1,Pegivirus,equine pegivirus,NS4A,104
+395,NC_020902.1,Pegivirus,equine pegivirus,NS4B,301
+396,NC_020902.1,Pegivirus,equine pegivirus,NS5A,720
+397,NC_020902.1,Pegivirus,equine pegivirus,RdRp,596
+398,NC_038433.1,Pegivirus,Theiler’s disease associated virus,C,26
+399,NC_038433.1,Pegivirus,Theiler’s disease associated virus,E1,174
+400,NC_038433.1,Pegivirus,Theiler’s disease associated virus,E2,422
+401,NC_038433.1,Pegivirus,Theiler’s disease associated virus,NS2,222
+402,NC_038433.1,Pegivirus,Theiler’s disease associated virus,NS3,625
+403,NC_038433.1,Pegivirus,Theiler’s disease associated virus,NS4A,89
+404,NC_038433.1,Pegivirus,Theiler’s disease associated virus,NS4B,277
+405,NC_038433.1,Pegivirus,Theiler’s disease associated virus,RdRp,599
+406,NC_001710.1,Pegivirus,human pegivirus genotype 2,E1,360
+407,NC_001710.1,Pegivirus,human pegivirus genotype 2,E2,312
+408,NC_001710.1,Pegivirus,human pegivirus genotype 2,NS3,626
+409,NC_001710.1,Pegivirus,human pegivirus genotype 2,NS4A,66
+410,NC_001710.1,Pegivirus,human pegivirus genotype 2,NS4B,281
+411,NC_001710.1,Pegivirus,human pegivirus genotype 2,NS5A,412
+412,NC_001710.1,Pegivirus,human pegivirus genotype 2,RdRp,563
+413,NC_021154.1,Pegivirus,rodent pegivirus,E1,190
+414,NC_021154.1,Pegivirus,rodent pegivirus,E2,371
+415,NC_021154.1,Pegivirus,rodent pegivirus,NS2,241
+416,NC_021154.1,Pegivirus,rodent pegivirus,NS3,606
+417,NC_021154.1,Pegivirus,rodent pegivirus,NS4A,112
+418,NC_021154.1,Pegivirus,rodent pegivirus,NS4B,260
+419,NC_021154.1,Pegivirus,rodent pegivirus,NS5A,666
+420,NC_021154.1,Pegivirus,rodent pegivirus,RdRp,567
+421,NC_001837.1,Pegivirus,GB virus-A; simian pegivirus,E1,304
+422,NC_001837.1,Pegivirus,GB virus-A; simian pegivirus,E2,405
+423,NC_001837.1,Pegivirus,GB virus-A; simian pegivirus,NS3,625
+424,NC_001837.1,Pegivirus,GB virus-A; simian pegivirus,NS4A,66
+425,NC_001837.1,Pegivirus,GB virus-A; simian pegivirus,NS4B,288
+426,NC_001837.1,Pegivirus,GB virus-A; simian pegivirus,NS5A,465
+427,NC_001837.1,Pegivirus,GB virus-A; simian pegivirus,RdRp,561
+428,NC_030291.1,Pegivirus,GB virus-D,C,57
+429,NC_030291.1,Pegivirus,GB virus-D,E1,190
+430,NC_030291.1,Pegivirus,GB virus-D,E2,337
+431,NC_030291.1,Pegivirus,GB virus-D,NS2,241
+432,NC_030291.1,Pegivirus,GB virus-D,NS3,627
+433,NC_030291.1,Pegivirus,GB virus-D,NS4A,80
+434,NC_030291.1,Pegivirus,GB virus-D,NS4B,284
+435,NC_030291.1,Pegivirus,GB virus-D,NS5A,472
+436,NC_030291.1,Pegivirus,GB virus-D,RdRp,576
+437,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,N-Pro,168
+438,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,C,102
+439,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,RNAse,227
+440,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,E1,195
+441,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,E2,374
+442,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,p7,70
+443,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,NS3,683
+444,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,NS4A,64
+445,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,NS4B,347
+446,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,NS5A,496
+447,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,RdRp,719
+448,NC_003678.1,Orthopestivirus,giraffe pestivirus,E2,374
+449,NC_003679.1,Orthopestivirus,Border disease virus,N-Pro,168
+450,NC_003679.1,Orthopestivirus,Border disease virus,C,100
+451,NC_003679.1,Orthopestivirus,Border disease virus,RNAse,227
+452,NC_003679.1,Orthopestivirus,Border disease virus,E1,195
+453,NC_003679.1,Orthopestivirus,Border disease virus,E2,373
+454,NC_003679.1,Orthopestivirus,Border disease virus,p7,70
+455,NC_003679.1,Orthopestivirus,Border disease virus,NS3,683
+456,NC_003679.1,Orthopestivirus,Border disease virus,NS4A,64
+457,NC_003679.1,Orthopestivirus,Border disease virus,NS4B,347
+458,NC_003679.1,Orthopestivirus,Border disease virus,NS5A,497
+459,NC_003679.1,Orthopestivirus,Border disease virus,RdRp,718
+460,KY793107.1,Orthopestivirus,nan,N-Pro,180
+461,OQ575361.1,Orthopestivirus,nan,E2,241
+462,MK564005.1,Orthopestivirus,nan,NS4A,68
+463,MK564005.1,Orthopestivirus,nan,NS4B,339
+464,NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,NS2,543
+465,NC_003679.1,Orthopestivirus,Border disease virus,NS2,453

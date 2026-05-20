@@ -1,0 +1,210 @@
+{
+    "peptides_labels": {
+        "X": [
+            "putative_X_protein"
+        ],
+        "Y": [
+            "putative_Y_protein"
+        ],
+        "preM": [
+            "premembrane_protein",
+            "PreM_protein",
+            "membrane_glycoprotein_precursor_prM",
+            "M_protein_precursor",
+            "protein_pr",
+            "membrane-associated_glycoprotein_precursor",
+            "pre-membrane_protein_prM",
+            "prM"
+        ],
+        "pr": [
+            "protein_pr"
+        ],
+        "M": [
+            "membrane_glycoprotein_M",
+            "matrix_protein_M",
+            "membrane_protein",
+            "matrix_protein",
+            "membrane_protein_M"
+        ],
+        "ancC": [
+            "anchored_capsid_protein_anchC",
+            "ancC",
+            "anchored_core_protein_anchC",
+            "anchored_capsid_protein_ancC",
+            "anchored_core_protein_C",
+            "putative_enchored_capsid_(core)_protein",
+            "anchored_capsid_protein"
+        ],
+        "2K": [
+            "2K_protein",
+            "protein_2K",
+            "nonstructural_protein_2K",
+            "putative_2K_protein"
+        ],
+        "E1": [
+            "envelope_protein_E1",
+            "envelope_glycoprotein_E1",
+            "putative_E1_protein",
+            "E1_protein"
+        ],
+        "E2": [
+            "structural_glycoprotein_E2",
+            "envelope_protein_E2",
+            "putative_E2_protein",
+            "envelope_glycoprotein_E2",
+            "E2_protein"
+        ],
+        "E2-p7": [
+            "E2*"
+        ],
+        "E": [
+            "envelope_protein_E",
+            "envelope_protein",
+            "envelope_membrane-associated_glycoprotein"
+        ],
+        "p7": [
+            "protein_p7",
+            "nonstructural_protein_p7",
+            "p7_protein"
+        ],
+        "p7-NS2": [
+            "putative_protein_p7-NS2"
+        ],
+        "NS1": [
+            "non-structural_protein_NS1",
+            "nonstructural_protein_NS1_prime",
+            "NS1'_protein",
+            "nonstructural_protein_NS1",
+            "non-structural_protein_1"
+        ],
+        "NS1*": [
+            "NS1'"
+        ],
+        "NS2": [
+            "putative_NS2",
+            "nonstructural_protein_NS2",
+            "NS2_protein",
+            "putative_NS2_protein"
+        ],
+        "NS2A": [
+            "non-structural_protein_2A",
+            "non-structural_protein_NS2a",
+            "nonstructural_protein_NS2A",
+            "nonstructural_protein_NS2a"
+        ],
+        "NS2B": [
+            "non-structural_protein_2B",
+            "nonstructural_protein_NS2b",
+            "non-structural_protein_NS2b",
+            "nonstructural_protein_NS2B"
+        ],
+        "NS2-3": [
+            "NTPase/RNA_helicase_(NS3)"
+        ],
+        "NS3": [
+            "protease/helicase_protein_NS3",
+            "putative_NS3_protein",
+            "NTPase/RNA_helicase_(NS3)",
+            "nonstructural_protein_NS3",
+            "non-structural_protein_NS3",
+            "NS3_proteinase/ATPase/helicase",
+            "protease-helicase_NS3",
+            "non-structural_protein_3",
+            "NTPase/RNA_helicase",
+            "NS3_protease/helicase",
+            "putative_NS3"
+        ],
+        "NS4A": [
+            "nonstructural_protein_NS4A",
+            "putative_NS4A_protein",
+            "non-structural_protein_4A",
+            "non-structural_protein_NS4a",
+            "putative_NS4A",
+            "nonstructural_protein_NS4a",
+            "NS4A_protein",
+            "NS4a"
+        ],
+        "NS4B": [
+            "nonstructural_protein_NS4B",
+            "putative_NS4B_protein",
+            "non-structural_protein_NS4b",
+            "nonstructural_protein_NS4b",
+            "non-structural_protein_4B",
+            "NS4B_protein",
+            "putative_NS4B",
+            "NS4b"
+        ],
+        "NS5A": [
+            "putative_NS5A",
+            "nonstructural_protein_NS5A",
+            "putative_NS5A_protein",
+            "NS5A_protein"
+        ],
+        "RdRp": [
+            "putative_NS5B",
+            "putative_NS5B_protein",
+            "RNA-dependent_RNA_polymerase_NS5B",
+            "nonstructural_protein_NS5B",
+            "putative_NS5B_RNA-dependent_RNA_polymerase",
+            "RNA-dependent_RNA_polymerase",
+            "NS5B_RNA-dependent_RNA_polymerase",
+            "NS5",
+            "non-structural_protein_5",
+            "RNA-dependent_RNA_polymerase_NS5",
+            "nonstructural_protein_NS5"
+        ],
+        "RNAse": [
+            "RNAse"
+        ],
+        "C": [
+            "putative_truncated_C_protein",
+            "core_protein",
+            "core_protein_C",
+            "capsid_protein_C",
+            "capsid_(core)_protein",
+            "capsid_protein"
+        ],
+        "N-Pro": [
+            "N-Pro",
+            "Npro"
+        ],
+        "NA": [
+            "hypothetical_protein",
+            "putative_signal_peptide"
+        ]
+    },
+    "seqs_to_split": {
+        "RefSeqID|peptideName__": [
+            "seqname1",
+            "seqname2",
+            100
+        ],
+        "NC_001461.1|NS2-3__": [
+            "NC_001461.1|NS2",
+            "NC_001461.1|NS3",
+            543
+        ],
+        "NC_003679.1|NS2-3__": [
+            "NC_003679.1|NS2",
+            "NC_003679.1|NS3",
+            453
+        ]
+    },
+    "peptides_to_remove": [
+        "pr",
+        "M",
+        "p7-NS2",
+        "E2-p7",
+        "ancC",
+        "NS2-3",
+        "X",
+        "Y",
+        "NA",
+        "2K"
+    ],
+    "custom_peptides": {
+        "KY793107.1": "product",
+        "OQ575361.1": "product",
+        "MK564005.1": "mature_peptide"
+    }
+}

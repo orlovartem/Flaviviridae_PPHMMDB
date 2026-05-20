@@ -1,0 +1,52 @@
+refseq_id,genus,virus_name(s),n_peptides,C,E,E1,E2,N-Pro,NS1,NS2,NS2A,NS2B,NS3,NS4A,NS4B,NS5A,RNAse,RdRp,p7,preM
+NC_009026.2,Orthoflavivirus,Aroa virus,10,107,501,0,0,0,352,0,227,131,618,127,253,0,0,905,0,167
+NC_018705.3,Orthoflavivirus,Ntaya virus,10,105,501,0,0,0,352,0,227,131,619,126,254,0,0,905,0,167
+NC_015843.2,Orthoflavivirus,Tembusu virus,10,105,501,0,0,0,352,0,227,131,619,126,254,0,0,905,0,167
+NC_012532.1,Orthoflavivirus,Zika virus,10,104,500,0,0,0,352,0,226,130,617,127,251,0,0,903,0,168
+NC_009029.2,Orthoflavivirus,Kokobera virus,10,103,501,0,0,0,351,0,224,130,616,126,250,0,0,903,0,167
+NC_009028.2,Orthoflavivirus,Ilhéus virus,10,101,501,0,0,0,353,0,227,131,618,126,255,0,0,905,0,167
+NC_007580.2,Orthoflavivirus,St. Louis encephalitis virus,10,104,501,0,0,0,352,0,227,131,618,126,258,0,0,906,0,167
+NC_006551.1,Orthoflavivirus,Usutu virus,10,104,500,0,0,0,352,0,227,131,619,126,258,0,0,905,0,167
+NC_005062.1,Orthoflavivirus,Omsk hemorrhagic fever virus,10,96,496,0,0,0,352,0,230,131,621,126,252,0,0,903,0,168
+NC_004119.1,Orthoflavivirus,Montana myotis leukoencephalitis virus,10,90,484,0,0,0,354,0,226,130,616,121,254,0,0,897,0,166
+NC_003687.1,Orthoflavivirus,Powassan virus,10,94,497,0,0,0,353,0,230,131,622,126,252,0,0,903,0,168
+NC_003676.1,Orthoflavivirus,Apoi virus,10,93,485,0,0,0,353,0,225,130,616,119,252,0,0,897,0,161
+NC_003675.1,Orthoflavivirus,Rio Bravo virus,10,88,484,0,0,0,353,0,229,130,617,121,258,0,0,897,0,165
+NC_003690.1,Orthoflavivirus,Langat virus,10,96,499,0,0,0,349,0,230,131,621,126,252,0,0,903,0,164
+NC_002031.1,Orthoflavivirus,yellow fever virus,10,101,493,0,0,0,352,0,224,130,623,126,250,0,0,905,0,164
+NC_000943.1,Orthoflavivirus,Murray Valley encephalitis virus,10,105,501,0,0,0,352,0,227,131,619,126,258,0,0,905,0,167
+NC_001437.1,Orthoflavivirus,Japanese encephalitis virus,10,105,500,0,0,0,352,0,227,131,619,126,255,0,0,905,0,167
+NC_003635.1,Orthoflavivirus,Modoc virus,10,91,482,0,0,0,353,0,221,132,618,121,254,0,0,898,0,87
+NC_001477.1,Orthoflavivirus,dengue virus type 1,10,100,495,0,0,0,352,0,218,130,619,127,249,0,0,899,0,166
+NC_001563.2,Orthoflavivirus,West Nile virus,10,105,497,0,0,0,352,0,231,131,619,126,256,0,0,905,0,167
+NC_001672.1,Orthoflavivirus,tick-borne encephalitis virus-European subtype,10,96,496,0,0,0,352,0,230,131,621,126,252,0,0,903,0,168
+NC_001474.2,Orthoflavivirus,dengue virus type 2,10,100,495,0,0,0,352,0,218,130,618,127,248,0,0,900,0,166
+NC_026623.1,Orthoflavivirus,Cacipacoré virus,10,104,501,0,0,0,352,0,227,132,618,126,255,0,0,905,0,167
+NC_001809.1,Orthoflavivirus,louping ill virus,10,96,496,0,0,0,352,0,230,131,621,126,252,0,0,903,0,169
+NC_025672.1,Orthohepacivirus,Norway rat hepacivirus 1,10,208,0,243,271,0,0,198,0,0,621,57,249,506,0,583,55,0
+NC_030791.1,Orthohepacivirus,hepatitis C virus genotype 7a,10,191,0,192,367,0,0,217,0,0,631,54,261,446,0,591,63,0
+NC_021153.1,Orthohepacivirus,rodent hepacivirus,10,168,0,185,280,0,0,198,0,0,621,58,246,355,0,583,54,0
+NC_031916.1,Orthohepacivirus,bat hepacivirus,10,161,0,203,265,0,0,212,0,0,629,57,259,459,0,597,59,0
+NC_038432.1,Orthohepacivirus,bovine hepacivirus,10,155,0,190,267,0,0,204,0,0,624,54,250,396,0,579,60,0
+NC_038428.1,Orthohepacivirus,rodent hepacivirus,10,172,0,197,255,0,0,204,0,0,622,56,251,385,0,586,53,0
+NC_004102.1,Orthohepacivirus,hepatitis C virus genotype 1a,10,191,0,192,363,0,0,217,0,0,631,54,261,448,0,591,63,0
+NC_009826.1,Orthohepacivirus,hepatitis C virus genotype 5a,10,191,0,192,364,0,0,217,0,0,631,54,261,450,0,591,63,0
+NC_009824.1,Orthohepacivirus,hepatitis C virus genotype 3a,10,191,0,192,369,0,0,217,0,0,631,54,261,452,0,591,63,0
+NC_038431.1,Orthohepacivirus,bat hepacivirus,10,189,0,193,321,0,0,217,0,0,628,55,259,456,0,590,63,0
+NC_038426.1,Orthohepacivirus,GB virus-B,10,156,0,192,265,0,0,208,0,0,627,48,248,411,0,590,119,0
+NC_038425.1,Orthohepacivirus,non-primate hepacivirus,10,204,0,188,334,0,0,217,0,0,631,54,257,406,0,588,63,0
+NC_025673.1,Orthohepacivirus,Norway rat hepacivirus 2,10,165,0,216,272,0,0,197,0,0,620,61,239,449,0,580,56,0
+NC_038430.1,Orthohepacivirus,bat hepacivirus,10,190,0,193,325,0,0,217,0,0,628,56,257,504,0,591,63,0
+NC_038427.1,Orthohepacivirus,rodent hepacivirus,10,147,0,173,293,0,0,198,0,0,621,58,246,479,0,585,55,0
+KY793107.1,Orthopestivirus,nan,1,0,0,0,0,180,0,0,0,0,0,0,0,0,0,0,0,0
+NC_003679.1,Orthopestivirus,Border disease virus,12,100,0,195,373,168,0,453,0,0,683,64,347,497,227,718,70,0
+NC_003678.1,Orthopestivirus,giraffe pestivirus,1,0,0,0,374,0,0,0,0,0,0,0,0,0,0,0,0,0
+NC_001461.1,Orthopestivirus,bovine viral diarrhea virus 1,12,102,0,195,374,168,0,543,0,0,683,64,347,496,227,719,70,0
+MK564005.1,Orthopestivirus,nan,2,0,0,0,0,0,0,0,0,0,0,68,339,0,0,0,0,0
+OQ575361.1,Orthopestivirus,nan,1,0,0,0,241,0,0,0,0,0,0,0,0,0,0,0,0,0
+NC_021154.1,Pegivirus,rodent pegivirus,8,0,0,190,371,0,0,241,0,0,606,112,260,666,0,567,0,0
+NC_020902.1,Pegivirus,equine pegivirus,8,0,0,192,293,0,0,242,0,0,609,104,301,720,0,596,0,0
+NC_038433.1,Pegivirus,Theiler’s disease associated virus,8,26,0,174,422,0,0,222,0,0,625,89,277,0,0,599,0,0
+NC_001837.1,Pegivirus,GB virus-A; simian pegivirus,7,0,0,304,405,0,0,0,0,0,625,66,288,465,0,561,0,0
+NC_001710.1,Pegivirus,human pegivirus genotype 2,7,0,0,360,312,0,0,0,0,0,626,66,281,412,0,563,0,0
+NC_030291.1,Pegivirus,GB virus-D,9,57,0,190,337,0,0,241,0,0,627,80,284,472,0,576,0,0
