@@ -1,4 +1,4 @@
-# Flaviviridae Mature Protein Profiling Pipeline
+# Flaviviridae Mature Protein Profiles Pipeline
 
 A comprehensive pipeline for processing flavivirus genomic data, extracting mature proteins, clustering sequences, building alignments, and creating HMM profiles.
 
